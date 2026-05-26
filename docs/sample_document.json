@@ -1,0 +1,8 @@
+{
+  "document_id": "system-brief",
+  "title": "System Brief",
+  "text": "This application implements an agentic retrieval augmented generation workflow on Google Cloud. Documents are persisted as JSON artifacts in Cloud Storage when STORAGE_BUCKET is configured. The FastAPI service is containerized for Cloud Run. The assistant retrieves relevant chunks before calling Gemini through Vertex AI. Evaluation cases measure whether answers include expected grounded terms, and evaluation outputs are stored as artifacts for review.",
+  "metadata": {
+    "source": "sample"
+  }
+}

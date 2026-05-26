@@ -1,0 +1,17 @@
+[
+  {
+    "id": "storage",
+    "question": "Where are document artifacts stored?",
+    "expected_terms": ["Cloud Storage", "artifacts"]
+  },
+  {
+    "id": "deployment",
+    "question": "How is the service deployed?",
+    "expected_terms": ["Cloud Run", "FastAPI"]
+  },
+  {
+    "id": "model",
+    "question": "Which Google AI platform powers generation?",
+    "expected_terms": ["Vertex AI", "Gemini"]
+  }
+]
